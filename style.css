@@ -1,0 +1,38 @@
+html, body {
+    font-family: 'monserrat', sans-serif;
+    background: #AFA0BD;
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #AFA0BD;
+    text-align: center;
+    font-size: 1.5rem;
+    color: #402919;
+    padding: 1px;
+    flex: 0 0 auto;
+}
+
+#flipbook {
+    flex: 1 1 auto;              /* ocupa el espacio sobrante */
+    display: flex;
+    justify-content: center;     /* centra horizontal */
+    align-items: center;         /* centra vertical */
+    overflow: hidden;            /* que no se desborde */
+    background: #efefef;         /* opcional */
+}
+
+.footer {
+    background: #AFA0BD;
+    text-align: center;
+    font-size: 1.4rem;
+    padding: 10px;
+}
+
+footer a:hover {
+    color: #acb255;
+    text-decoration: none;
+}
